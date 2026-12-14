@@ -3,3 +3,4 @@ data/vehicles.csv
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+data/vehicles_clean.csv
