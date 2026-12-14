@@ -1,4 +1,5 @@
-vehicles.csv
+data/vehicles.csv
+.venv/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
